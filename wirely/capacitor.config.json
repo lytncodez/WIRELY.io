@@ -3,7 +3,7 @@
   "appName": "Wirely",
   "webDir": "client",
   "server": {
-    "url": "PASTE-YOUR-RAILWAY-LINK-HERE",
+    "url": "https://wirelyio-production.up.railway.app/",
     "cleartext": false
   },
   "android": {
