@@ -1,0 +1,12 @@
+{
+  "appId": "io.wirely.app",
+  "appName": "Wirely",
+  "webDir": "client",
+  "server": {
+    "url": "PASTE-YOUR-RAILWAY-LINK-HERE",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#000000"
+  }
+}
